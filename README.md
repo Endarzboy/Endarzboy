@@ -9,7 +9,7 @@
   <a href="https://endarzboy.github.io"><b>Website</b></a> ·
   <a href="https://scholar.google.com/citations?user=XR6wzDQAAAAJ">Google Scholar</a> ·
   <!-- <a href="https://orcid.org/0000-0003-2815-7993">ORCID</a> · -->
-  <a href="https://www.linkedin.com/in/maregu-assefa-mara">LinkedIn</a> ·
+  <a href="https://www.linkedin.com/in/maregu-assefa-mara">LinkedIn</a> 
   <!-- <a href="mailto:maregu.habtie@ku.ac.ae">Email</a> -->
 </p>
 
