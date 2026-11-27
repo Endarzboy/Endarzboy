@@ -8,9 +8,9 @@
 <p align="center">
   <a href="https://endarzboy.github.io"><b>Website</b></a> ·
   <a href="https://scholar.google.com/citations?user=XR6wzDQAAAAJ">Google Scholar</a> ·
-  <a href="https://orcid.org/0000-0003-2815-7993">ORCID</a> ·
+  <!-- <a href="https://orcid.org/0000-0003-2815-7993">ORCID</a> · -->
   <a href="https://www.linkedin.com/in/maregu-assefa-mara">LinkedIn</a> ·
-  <a href="mailto:maregu.habtie@ku.ac.ae">Email</a>
+  <!-- <a href="mailto:maregu.habtie@ku.ac.ae">Email</a> -->
 </p>
 
 ---
@@ -35,4 +35,5 @@ I build label-efficient vision models for **medical image analysis**: uncertaint
 - Co-advising PhD research on brain-lesion segmentation, 3D medical VQA and label-efficient classification
 - Building a real-time, vision-based class attendance system at [CVML-KU](https://github.com/CVML-KU)
 
-<sub>Open to collaborations on medical imaging and representation learning. Feel free to reach out.</sub>
+<sub>Open to collaborations on medical imaging and representation learning. </sub?
+<sub>Feel free to reach out: ```maregu.habtie@ku.ac.ae```</sub>
