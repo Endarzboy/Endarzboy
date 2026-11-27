@@ -35,5 +35,5 @@ I build label-efficient vision models for **medical image analysis**: uncertaint
 - Co-advising PhD research on brain-lesion segmentation, 3D medical VQA and label-efficient classification
 - Building a real-time, vision-based class attendance system at [CVML-KU](https://github.com/CVML-KU)
 
-<sub>Open to collaborations on medical imaging and representation learning. </sub?
+<sub>Open to collaborations on medical imaging and representation learning. </sub>
 <sub>Feel free to reach out: ```maregu.habtie@ku.ac.ae```</sub>
